@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Criminal Intent</string>
+    <string name="crime_title_hint">Enter a title for the crime.</string>
+  <string name="crime_title_label">Title</string>
+   <string name="crime_details_label">Details</string>
+    <string name="crime_solved_label">Solved</string>
+    <string name="call_suspect" translatable="false">Call Suspect</string>
+    <string name="no_phone_number" translatable="false">No phone number</string>
+    <string name="call_permission_denied" translatable="false">Cannot make call without permission</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
